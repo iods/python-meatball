@@ -26,6 +26,15 @@ Activate the virtual environment with `source venv/bin/activate` or paste it fro
 > Minimum Python version required is 3.6
 
 
+Fortune cookie analysis
+-----------------------
+
+From the repository root, run `python -m dark.fortune.analyze` to summarize
+[the collection](data/fortune.json) by color, restaurant and condition.
+The report keeps unknown restaurants visible and counts each lucky number
+at most once per slip. Slips without numbers still count toward the total.
+
+
 Development
 -----------
 
